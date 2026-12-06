@@ -1,0 +1,3 @@
+bawirjan Narbayev
+Matematika
+futbol oynaw
