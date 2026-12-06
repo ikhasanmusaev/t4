@@ -1,3 +1,0 @@
-Hasan Musaev
-Matematika
-gaming
