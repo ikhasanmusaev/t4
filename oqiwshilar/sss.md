@@ -1,0 +1,4 @@
+gulsevar
+matematika
+chizish
+
