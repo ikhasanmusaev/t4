@@ -1,0 +1,3 @@
+Adilbayev Damir
+Matematika
+gaming
