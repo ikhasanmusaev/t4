@@ -1,0 +1,4 @@
+Javlonbek Baltabayev
+Informatika
+Futbol
+
