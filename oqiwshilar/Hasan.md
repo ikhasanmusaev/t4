@@ -1,3 +1,1 @@
-Hasan Musaev
-Matematika
-gaming
+Nurgul
